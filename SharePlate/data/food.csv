@@ -1,0 +1,12 @@
+foodID,foodName,category,quantity,unit,donorID,location,preparedTime,consumeBefore,status
+101,NON VEG,NON,12,10,1,RVCE,2026-12-11 10:00,2026-12-11 14:00,AVAILABLE
+101,Rice Meals,VEG,30,MEALS,1,College Canteen,2026-12-12 09:00,2026-12-12 13:00,AVAILABLE
+101,Rice Meals,VEG,30,MEALS,1,College Canteen,2026-12-12 09:00,2026-12-12 13:00,AVAILABLE
+102,Rice Meals,VEG,30,MEALS,1,College Canteen,2026-12-12 09:00,2026-12-12 13:00,AVAILABLE
+103,Rice Meals,VEG,30,MEALS,1,College Canteen,2026-12-12 09:00,2026-12-12 13:00,AVAILABLE
+104,Veg Meals,VEG,25,,1,Canteen,2026-12-12 10:00,2026-12-12 14:00,CANCELLED
+105,Rice,Cooked Food,10,MEALS,1,Bengaluru,12:00,18:00,AVAILABLE
+106,Rice,Cooked Food,2,servings,1,hhjsujhbhsuh,2026-12-12,2026-12-12T22:00,AVAILABLE
+107,Rice,Cooked Food,20,servings,1,ghghthgkyu,2026-12-12,2026-12-12T22:00,AVAILABLE
+108,Rice,Cooked Food,30,servings,1,uhfshfh,2026-12-12,2026-12-12T22:42,AVAILABLE
+109,Rice,Cooked Food,5,servings,1,hjghjb,2026-12-12,2026-12-13T10:00,AVAILABLE

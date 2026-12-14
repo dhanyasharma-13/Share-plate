@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Food - SharePlate</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">🍃 SharePlate</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="donor.html">Donate Food</a>
+            <a href="recipient.html">Find Food</a>
+            <a href="volunteer.html">Volunteer</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <section class="page-heading">
+        <h1>Available Food</h1>
+        <p>Find food donations in your community.</p>
+    </section>
+
+    <!-- Food search -->
+    <section class="search-section">
+        <input
+            type="search"
+            id="searchFood"
+            placeholder="Search food or location..."
+        >
+
+        <select id="filterCategory">
+            <option value="">All Categories</option>
+            <option>Cooked Food</option>
+            <option>Fruits</option>
+            <option>Vegetables</option>
+            <option>Bakery</option>
+            <option>Packaged Food</option>
+        </select>
+
+        <button class="btn" id="searchButton">
+            Search
+        </button>
+    </section>
+
+    <!-- Food listings are inserted here by JavaScript -->
+    <section id="foodList" class="card-container">
+    </section>
+
+    <h2 class="section-title">My Food Requests</h2>
+
+    <section id="myRequests" class="form-container">
+    </section>
+
+    <footer>
+        <p>© 2026 SharePlate</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+
+/* =====================================
+   SHAREPLATE - MAIN CSS
+   ===================================== */
+
+/* 1. Global settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #34785b;
+    --dark-green: #24543d;
+    --light-green: #eaf4ed;
+    --cream: #fafaf5;
+    --text: #24382d;
+    --muted: #718078;
+    --white: #ffffff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* 2. Navigation bar */
+.navbar {
+    background: var(--white);
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--green);
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.navbar nav a:hover {
+    color: var(--green);
+}
+
+/* 3. Home hero section */
+.hero {
+    padding: 80px 8%;
+    min-height: 440px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: linear-gradient(
+        120deg,
+        #edf5eb,
+        #f8faf5
+    );
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: var(--green);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero-content > p:not(.tagline) {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    font-size: 140px;
+    background: #dcebdd;
+    border-radius: 50%;
+    width: 260px;
+    height: 260px;
+    display: grid;
+    place-items: center;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* 4. Buttons */
+.btn {
+    background: var(--green);
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: var(--dark-green);
+}
+
+.btn.secondary {
+    background: white;
+    color: var(--green);
+    border: 1px solid var(--green);
+}
+
+/* 5. Statistics */
+.stats {
+    padding: 35px 6%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    background: white;
+}
+
+.stat-card {
+    background: var(--light-green);
+    padding: 22px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.stat-card h2 {
+    color: var(--green);
+    font-size: 30px;
+}
+
+.stat-card p {
+    color: var(--muted);
+}
+
+/* 6. General sections */
+.section {
+    padding: 55px 7%;
+}
+
+.section > h2,
+.section-title {
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 27px;
+}
+
+/* 7. Cards */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e4eae4;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+}
+
+.card h3 {
+    margin: 12px 0;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.card-icon {
+    font-size: 40px;
+}
+
+/* 8. Page heading */
+.page-heading {
+    text-align: center;
+    padding: 45px 20px;
+    background: var(--light-green);
+}
+
+.page-heading h1 {
+    font-size: 34px;
+    color: var(--dark-green);
+}
+
+.page-heading p {
+    color: var(--muted);
+}
+
+/* 9. Forms */
+.form-container {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 15px 0 6px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce4dc;
+    border-radius: 7px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: 2px solid #9cc7a9;
+    border-color: var(--green);
+}
+
+form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+form button {
+    margin-top: 20px;
+    width: 100%;
+}
+
+form .inline-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+form .inline-label input {
+    width: auto;
+}
+
+#donationMessage,
+#volunteerMessage {
+    text-align: center;
+    margin-top: 15px;
+    color: var(--green);
+}
+
+/* 10. Search section */
+.search-section {
+    display: flex;
+    gap: 12px;
+    padding: 25px 7%;
+}
+
+.search-section input,
+.search-section select {
+    padding: 12px;
+    border: 1px solid #dce4dc;
+    border-radius: 7px;
+    min-width: 0;
+    flex: 1;
+}
+
+/* 11. Food listing cards */
+.food-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e4eae4;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.food-card h3 {
+    color: var(--green);
+    margin-bottom: 8px;
+}
+
+.food-card p {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 6px 0;
+}
+
+.food-card button {
+    margin-top: 15px;
+}
+
+/* 12. Requests and dashboard records */
+.request-item,
+.record-item {
+    background: white;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: 1px solid #e4eae4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.request-item p,
+.record-item p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.status {
+    background: #e5f3e8;
+    color: var(--green);
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* 13. Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    background: var(--dark-green);
+    color: white;
+}
+
+/* 14. Responsive mobile design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 20px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 190px;
+        height: 190px;
+        font-size: 100px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    .form-container {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+.donation-message {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    color: #176b3a;
+    background-color: #e8f7ed;
+}

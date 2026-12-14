@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SharePlate</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">🍃 SharePlate</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="donor.html">Donate Food</a>
+            <a href="recipient.html">Find Food</a>
+            <a href="volunteer.html">Volunteer</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <section class="page-heading">
+        <h1>Admin Dashboard</h1>
+        <p>Monitor the food-sharing system.</p>
+    </section>
+
+    <!-- Summary cards -->
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2 id="totalDonations">0</h2>
+            <p>Total Donations</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="totalRequests">0</h2>
+            <p>Total Requests</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="totalVolunteers">0</h2>
+            <p>Volunteers</p>
+        </div>
+
+        <div class="stat-card">
+            <h2 id="totalDeliveries">0</h2>
+            <p>Completed Deliveries</p>
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Donation Records</h2>
+        <div id="donationRecords"></div>
+
+        <h2>Food Request Records</h2>
+        <div id="requestRecords"></div>
+
+        <h2>Volunteer Records</h2>
+        <div id="volunteerRecords"></div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 SharePlate</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

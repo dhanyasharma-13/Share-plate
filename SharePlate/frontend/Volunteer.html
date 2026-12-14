@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer - SharePlate</title>
+    <link rel="stylesheet" href="css/Style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">🍃 SharePlate</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="donor.html">Donate Food</a>
+            <a href="recipient.html">Find Food</a>
+            <a href="volunteer.html">Volunteer</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <section class="page-heading">
+        <h1>Become a Volunteer</h1>
+        <p>Help deliver donated food to people in need.</p>
+    </section>
+
+    <!-- Volunteer registration form -->
+    <section class="form-container">
+
+        <form id="volunteerForm">
+
+            <label>Full Name</label>
+            <input type="text" id="volunteerName" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="volunteerPhone" required>
+
+            <label>Area / Location</label>
+            <input type="text" id="volunteerArea" required>
+
+            <label>Availability</label>
+            <select id="availability">
+                <option>Weekdays</option>
+                <option>Weekends</option>
+                <option>Flexible</option>
+            </select>
+
+            <button type="submit" class="btn">
+                Register as Volunteer
+            </button>
+
+        </form>
+
+        <p id="volunteerMessage"></p>
+
+    </section>
+
+    <!-- Delivery requests -->
+    <section class="section">
+        <h2>Delivery Requests</h2>
+
+        <div id="deliveryList">
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 SharePlate</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

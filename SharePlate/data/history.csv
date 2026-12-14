@@ -1,0 +1,3 @@
+requestID,foodID,recipientID,requestedQuantity,status
+1,106,1,8,DELIVERED
+2,109,1,5,PENDING
